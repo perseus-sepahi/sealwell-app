@@ -11,7 +11,7 @@ Encrypt, compress and archive any file on your Mac, without sending anything any
 - **Encrypt** any file or folder with AES-256: a Sealwell Vault (authenticated, names and sizes hidden), a 7-Zip or ZIP archive anyone can open, or a protected PDF that still opens in Preview.
 - **Compress** photos, PDFs, video, audio and Office files: lossless, a quality level or a target size, with a live size estimate, a quality score and a before/after slider.
 - **Create archives** in ZIP, 7-Zip and TAR, with AES-256 passwords and split volumes.
-- **Extract** ZIP, RAR (including multi-part), 7-Zip, TAR, ISO, DMG and more; browse, search and extract a part.
+- **Extract** ZIP, RAR (including RAR5 and multi-part sets, opened from any part), 7-Zip, TAR, ISO, DMG and more; browse, search and extract a part.
 - **Unlock** Sealwell Vaults, protected PDFs and encrypted archives.
 
 Everything happens on your Mac. Sealwell has no account, no analytics and no network connections.
